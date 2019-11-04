@@ -7,9 +7,11 @@ Number conversion is handled by the semantics backend, which should be transpare
 
 All non-strings can be converted to strings with the `to_string(_)` function, and strings can be concatenated with the `+` operator.
 
+## Symbol
 A **symbol** is a known, unquoted name that must be defined as an element of some [domain](Domains) before it can be referenced anywhere else in the code.
 
-# Lists
+# Complex types
+## Lists
 Lists are also strictly typesafe, and thus each list type must be explicitly defined before it can be used.
 ### List Type Definition Example:
 ```C#
@@ -18,7 +20,7 @@ list[list[number]]
 ```
 This defines two list types. One that contains numbers and one that contains lists of numbers.
 
-# Compounds
+## Compounds
 A compound is a typesafe key-value structure that can contain elements of mixed types.
 ### Compound Type Definition Example:
 ```C#
