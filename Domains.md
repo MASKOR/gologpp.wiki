@@ -23,4 +23,4 @@ DOMAIN_LHS \ DOMAIN_RHS // Difference
 `DOMAIN_LHS` and `DOMAIN_RHS` can be arbitrary [domain expressions](Domains#domain-expressions), but they must be of the same type.
 
 ## Bugs
-See issue #13
+See [issue #13](/MASKOR/gologpp/issues/13)
