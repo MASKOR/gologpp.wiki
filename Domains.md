@@ -20,4 +20,7 @@ DOMAIN_LHS | DOMAIN_RHS // Union
 DOMAIN_LHS & DOMAIN_RHS // Intersection
 DOMAIN_LHS \ DOMAIN_RHS // Difference
 ```
-`DOMAIN_LHS` and `DOMAIN_RHS` can be arbitrary domain expression, but they must be of the same type.
+`DOMAIN_LHS` and `DOMAIN_RHS` can be arbitrary [domain expressions](Domains#domain-expressions), but they must be of the same type.
+
+## Bugs
+See issue #13
