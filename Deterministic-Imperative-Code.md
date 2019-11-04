@@ -7,6 +7,7 @@ Syntax:
 }
 ```
 Execute each `IMPERATIVE_STATEMENT` in succession.
+
 **Fails**: When one of its elements fails.
 
 **Possible**: Iff the first element is possible.
