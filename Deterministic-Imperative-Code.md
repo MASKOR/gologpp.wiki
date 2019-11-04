@@ -1,4 +1,4 @@
-### Block of code
+## Block of code
 Syntax:
 ```
 {
@@ -10,7 +10,7 @@ Syntax:
 
 **Possible**: Iff the first element is possible.
 
-### While loop
+## While loop
 Syntax:
 ```
 while (BOOLEAN_EXPRESSION)
@@ -20,7 +20,7 @@ while (BOOLEAN_EXPRESSION)
 
 **Possible**: Iff `BOOLEAN_EXPRESSION` is false or `IMPERATIVE_STATEMENT` is possible.
 
-### Conditional branching
+## Conditional branching
 Syntax:
 ```
 if (BOOLEAN_EXPRESSION)
@@ -32,7 +32,7 @@ if (BOOLEAN_EXPRESSION)
 
 **Possible**: Iff according to the `BOOLEAN_EXPRESSION` the respective `IMPERATIVE_STATEMENT` is possible.
 
-### Testing for a boolean condition
+## Testing for a boolean condition
 Block until some condition holds.
 Syntax:
 ```
@@ -42,7 +42,7 @@ test(BOOLEAN_EXPRESSION);
 
 **Possible**: Iff `BOOLEAN_EXPRESSION` evaluates to `true` in the current situation.
 
-### Concurrent execution
+## Concurrent execution
 Syntax:
 ```
 concurrent {
@@ -52,11 +52,13 @@ concurrent {
 ```
 Execute multiple imperative branches in parallel.
 
+**Caution**: Concurrent execution is currently undefined during planning. Thus it should not be placed anywhere under a [`solve`](Planning with reward function) statement
+
 **Fails**: When all of the `IMPERATIVE_STATEMENT`s have failed.
 
 **Possible**: Iff at least one `IMPERATIVE_STATEMENT` is possible.
 
-### Planning with reward function
+## Planning with reward function
 Syntax:
 ```
 solve (HORIZON, REWARD_FUNC)
