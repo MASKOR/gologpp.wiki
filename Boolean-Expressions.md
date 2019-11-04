@@ -20,8 +20,8 @@ false
 
 ## Boolean operations
 ```C#
-BOOLEAN_LHS & BOOLEAN_RHS  // Conjunction
-BOOLEAN_LHS | BOOLEAN_RHS  // Disjunction
+BOOLEAN_LHS &  BOOLEAN_RHS  // Conjunction
+BOOLEAN_LHS |  BOOLEAN_RHS  // Disjunction
 BOOLEAN_LHS == BOOLEAN_RHS // Equivalence
 BOOLEAN_LHS != BOOLEAN_RHS // XOR
 BOOLEAN_LHS -> BOOLEAN_RHS // Implication
