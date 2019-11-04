@@ -52,7 +52,7 @@ concurrent {
 ```
 Execute multiple imperative branches in parallel.
 
-**Caution**: Concurrent execution is currently undefined during planning. Thus it should not be placed anywhere under a [solve](Deterministic-Imperative-Code#Planning with reward function) statement
+**Caution**: Concurrent execution is currently undefined during planning. Thus it should not be placed anywhere under a [solve](Deterministic-Imperative-Code#planning-with-reward-function) statement
 
 **Fails**: When all of the `IMPERATIVE_STATEMENT`s have failed.
 
