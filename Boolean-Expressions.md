@@ -1,19 +1,19 @@
 A boolean expression is everything that evaluates to a truth value and can thus be used as a condition.
 
 ## Operations on lists of boolean values
-```
+```C#
 pop_front(LIST_EXPR)
 pop_back(LIST_EXPR)
 LIST_EXPR[INDEX]
 ```
 
 ## Boolean field access
-```
+```C#
 COMPOUND_EXPR . BOOLEAN_FIELD_NAME
 ```
 
 ## Verbatim truth value
-```
+```C#
 true
 false
 ```
