@@ -7,18 +7,7 @@ Number conversion is handled by the semantics backend, which should be transpare
 
 All non-strings can be converted to strings with the `to_string(_)` function, and strings can be concatenated with the `+` operator.
 
-A symbol is a known, unquoted name that must be defined as an element of some domain before it can be referenced anywhere else in the code.
-
-# Domains
-A domain is a typified set of values that can be used to restrict the possible arguments of an action or a fluent.
-Domain definitions can use the set operators `|` (union), `&` (intersection) and `\` (difference).
-
-### Domain Definition Example:
-```C#
-symbol domain blocks = {a, b, c}
-symbol domain locations = blocks | {table}
-```
-This defines the domain `blocks` to contain the symbols `a`, `b` and `c`, and the domain `locations` as the domain `blocks` with an additional element `table`.
+A **symbol** is a known, unquoted name that must be defined as an element of some [domain](Domains) before it can be referenced anywhere else in the code.
 
 # Lists
 Lists are also strictly typesafe, and thus each list type must be explicitly defined before it can be used.
