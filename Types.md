@@ -7,7 +7,7 @@ Number conversion is handled by the semantics backend, which should be transpare
 
 All non-strings can be converted to strings with the `to_string(_)` function, and strings can be concatenated with the `+` operator.
 
-## Symbol
+## Symbols
 A symbol is a known, unquoted name that must be defined as an element of some [domain](Domains) before it can be referenced anywhere else in the code.
 
 # Complex types
