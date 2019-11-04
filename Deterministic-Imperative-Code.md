@@ -1,5 +1,4 @@
 ## Block of code
-Syntax:
 ```
 {
     IMPERATIVE_STATEMENT
@@ -13,7 +12,6 @@ Execute each `IMPERATIVE_STATEMENT` in succession.
 **Possible**: Iff the first element is possible.
 
 ## While loop
-Syntax:
 ```
 while (BOOLEAN_EXPRESSION)
     IMPERATIVE_STATEMENT
@@ -23,7 +21,6 @@ while (BOOLEAN_EXPRESSION)
 **Possible**: Iff `BOOLEAN_EXPRESSION` is false or `IMPERATIVE_STATEMENT` is possible.
 
 ## Conditional branching
-Syntax:
 ```
 if (BOOLEAN_EXPRESSION)
     IMPERATIVE_STATEMENT
@@ -35,17 +32,16 @@ if (BOOLEAN_EXPRESSION)
 **Possible**: Iff according to the `BOOLEAN_EXPRESSION` the respective `IMPERATIVE_STATEMENT` is possible.
 
 ## Testing for a boolean condition
-Block until some condition holds.
-Syntax:
 ```
 test(BOOLEAN_EXPRESSION);
 ```
+Block until some condition holds.
+
 **Fails**: Never.
 
 **Possible**: Iff `BOOLEAN_EXPRESSION` evaluates to `true` in the current situation.
 
 ## Concurrent execution
-Syntax:
 ```
 concurrent {
     IMPERATIVE_STATEMENT
@@ -61,7 +57,6 @@ Execute multiple imperative branches in parallel.
 **Possible**: Iff at least one `IMPERATIVE_STATEMENT` is possible.
 
 ## Planning with reward function
-Syntax:
 ```
 solve (HORIZON, REWARD_FUNC)
     IMPERATIVE_CODE
@@ -71,7 +66,6 @@ The search depth is limited to `HORIZON` primitive actions.
 **Caution:** Note that both the _start_ and the _end_ of a [durative action](Actions) count as one primitive action.
 
 ## Return from function
-Syntax:
 ```
 RET_TYPE function NAME(TYPE1 arg1 [ , TYPE2 arg2 ... ])
     return RET_TYPE_EXPRESSION;
