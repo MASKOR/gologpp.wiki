@@ -1,3 +1,5 @@
+All imperative code is either executable (_possible_) or not, and once it has started executing, it may fail.
+
 ## Block of code
 ```
 {
