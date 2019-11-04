@@ -33,6 +33,7 @@ Fails: When the executed `IMPERATIVE_STATEMENT`.
 Possible: Iff according to the `BOOLEAN_EXPRESSION` the respective `IMPERATIVE_STATEMENT` is possible.
 
 ### Testing for a boolean condition
+Block until some condition holds.
 Syntax:
 ```
 test(BOOLEAN_EXPRESSION);
@@ -40,4 +41,17 @@ test(BOOLEAN_EXPRESSION);
 Fails: Never.
 
 Possible: Iff `BOOLEAN_EXPRESSION` evaluates to `true` in the current situation.
+
+### Concurrent execution
+Execute multiple imperative branches in parallel.
+Syntax:
+```
+concurrent {
+    IMPERATIVE_STATEMENT
+    [ IMPERATIVE_STATEMENT ... ]
+}
+```
+Fails: When all of the `IMPERATIVE_STATEMENT`s have failed.
+
+Possible: Iff at least one `IMPERATIVE_STATEMENT` is possible.
 
