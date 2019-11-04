@@ -64,4 +64,5 @@ solve (HORIZON, REWARD_FUNC)
 ```
 Find the executable (possible) choice for all nondeterminisms within `IMPERATIVE_CODE` that results in the highest cumulative reward from `REWARD_FUNC`.
 The search depth is limited to `HORIZON` primitive actions.
-Note that both the _start_ and the _end_ of a [durative action](Actions) count as one primitive action.
+**Caution:** Note that both the _start_ and the _end_ of a [durative action](Actions) count as one primitive action.
+
