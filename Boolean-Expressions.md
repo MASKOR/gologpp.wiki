@@ -20,22 +20,23 @@ false
 
 ## Boolean operations
 ```C#
-BOOLEAN_EXPR & BOOLEAN_EXPR  // Conjunction
-BOOLEAN_EXPR | BOOLEAN_EXPR  // Disjunction
-BOOLEAN_EXPR == BOOLEAN_EXPR // Equivalence
-BOOLEAN_EXPR != BOOLEAN_EXPR // XOR
-BOOLEAN_EXPR -> BOOLEAN_EXPR // Implication
+BOOLEAN_LHS & BOOLEAN_RHS  // Conjunction
+BOOLEAN_LHS | BOOLEAN_RHS  // Disjunction
+BOOLEAN_LHS == BOOLEAN_RHS // Equivalence
+BOOLEAN_LHS != BOOLEAN_RHS // XOR
+BOOLEAN_LHS -> BOOLEAN_RHS // Implication
 ```
 
 ## Comparison
 ```C#
-EXPR == EXPR
-EXPR != EXPR
-EXPR > EXPR
-EXPR >= EXPR
-EXPR < EXPR
-EXPR <= EXPR
+EXPR_LHS == EXPR_RHS
+EXPR_LHS != EXPR_RHS
+EXPR_LHS >  EXPR_RHS
+EXPR_LHS >= EXPR_RHS
+EXPR_LHS <  EXPR_RHS
+EXPR_LHS <= EXPR_RHS
 ```
+Both `EXPR_LHS` and `EXPR_RHS` must have the same type.
 
 ## Negation
 ```C#
