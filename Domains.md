@@ -1,8 +1,8 @@
-A domain is a definition of a named set of values of a certain type.
-It can be a verbatim set of values, or a composition of other domains.
+A domain is a typified set of values that can be used to restrict the possible arguments of an action or a fluent.
+It can be defined a verbatim set of values, or as composition of domain expression.
 It is only allowed at the global scope.
 
-# Global domain definition
+# Global definition
 ```C#
 TYPE domain NAME = DOMAIN_EXPRESSION;
 ```
@@ -22,5 +22,13 @@ DOMAIN_LHS \ DOMAIN_RHS // Difference
 ```
 `DOMAIN_LHS` and `DOMAIN_RHS` can be arbitrary [domain expressions](Domains#domain-expressions), but they must be of the same type.
 
-## Bugs
+# Example
+```C#
+symbol domain blocks = {a, b, c}
+symbol domain locations = blocks | {table}
+```
+This defines the domain `blocks` to contain the symbols `a`, `b` and `c`, and the domain `locations` as the domain `blocks` with an additional element `table`.
+
+
+# Bugs
 See [issue #13](/MASKOR/gologpp/issues/13)
