@@ -24,8 +24,8 @@ DOMAIN_LHS \ DOMAIN_RHS // Difference
 
 # Example
 ```C#
-symbol domain blocks = {a, b, c};
-symbol domain locations = blocks | {table};
+symbol domain blocks = {a, b, c}
+symbol domain locations = blocks | {table}
 ```
 This defines the domain `blocks` to contain the symbols `a`, `b` and `c`, and the domain `locations` as the domain `blocks` with an additional element `table`.
 
