@@ -1,3 +1,5 @@
+Nondeterminisms are intended the be used within a [planned block](Deterministic-Imperative-Code#planning-with-reward-function), where they will be resolved in such a way that the entire block becomes executable.
+
 ### Nondeterministic choice
 Syntax:
 ```
