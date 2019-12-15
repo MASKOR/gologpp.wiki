@@ -15,8 +15,8 @@ number function plus(number lhs, number rhs) = lhs + rhs
 
 For the syntax of the respective available expression types, see:
 - [Boolean Expressions](Boolean-Expressions)
-- [Numeric Expressions](Numeric-Expressions)
-- [String Expressions](String-Expressions)
-- [Symbols](Symbols)
-- [Lists](Lists)
-- [Compounds](Compounds)
+- [Numeric Expressions (TODO)](Numeric-Expressions)
+- [String Expressions (TODO)](String-Expressions)
+- [Symbols (TODO)](Symbols)
+- [Lists (TODO)](Lists)
+- [Compounds (TODO)](Compounds)
