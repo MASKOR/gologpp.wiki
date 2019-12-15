@@ -5,13 +5,13 @@ A fluent is defined by its signature, an initial configuration and an optional d
 
 ## Fluent Definition Example
 ```C#
-location fluent location(object x) {
+Location fluent location(Object x) {
 initially:
     (yellow_cup) = table;
     (green_cup) = table;
 }
 ```
-Here, `location` and `object` would typically be [domains](Domains).
+Here, `Location` and `Object` would typically be [domains](Domains).
 The definition thus says that the objects `yellow_cup` and `green_cup` are initially at the location `table`.
 The `initially:` block can also take a general form:
 ```C#
