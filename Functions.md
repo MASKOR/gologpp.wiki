@@ -4,7 +4,7 @@ In particular, that means they are always made up of exactly one expression of t
 
 ## Syntax
 ```C#
-TYPE function NAME(TYPE arg1 [, ...]) = EXPRESSION_OF_TYPE
+TYPE function NAME(TYPE arg1 [, TYPE arg2 ...]) = EXPRESSION_OF_TYPE
 ```
 
 ## Example
