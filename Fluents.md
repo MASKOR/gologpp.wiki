@@ -6,8 +6,6 @@ A fluent is defined by its signature, an initial configuration and an optional d
 ## Fluent Definition Example
 ```C#
 symbol fluent location(symbol x) {
-domain:
-    x in KnownObjects
 initially:
     (yellow_cup) = table;
     (green_cup) = table;
