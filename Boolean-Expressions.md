@@ -44,7 +44,7 @@ Both `EXPR_LHS` and `EXPR_RHS` must have the same type.
 ```
 
 ## Quantification
-```C#
+```
 exists (VAR) BOOLEAN_EXPR(VAR)
 forall (VAR) BOOLEAN_EXPR(VAR)
 ```
