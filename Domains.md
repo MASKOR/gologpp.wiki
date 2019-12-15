@@ -6,6 +6,8 @@ It is only allowed at the global scope.
 ```C#
 TYPE domain NAME = DOMAIN_EXPRESSION;
 ```
+After this, `NAME` denotes the subset of `TYPE` that is specified by `DOMAIN_EXPRESSION`, and `TYPE` is usable as any other type keyword.
+
 
 # Domain expressions
 ## Verbatim set expression
@@ -28,7 +30,3 @@ symbol domain blocks = {a, b, c}
 symbol domain locations = blocks | {table}
 ```
 This defines the domain `blocks` to contain the symbols `a`, `b` and `c`, and the domain `locations` as the domain `blocks` with an additional element `table`.
-
-
-# Bugs
-See [issue #13](/MASKOR/gologpp/issues/13)
