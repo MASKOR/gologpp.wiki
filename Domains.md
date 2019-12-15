@@ -6,7 +6,7 @@ It is only allowed at the global scope.
 ```C#
 TYPE domain NAME = DOMAIN_EXPRESSION;
 ```
-After this, `NAME` denotes the subset of `TYPE` that is specified by `DOMAIN_EXPRESSION`, and `TYPE` is usable as any other type keyword.
+After this, `NAME` denotes the subset of `TYPE` that is specified by `DOMAIN_EXPRESSION`, and `NAME` is usable as any other type keyword.
 
 
 # Domain expressions
