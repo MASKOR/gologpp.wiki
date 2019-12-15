@@ -4,11 +4,9 @@ In `golog++`, all actions are implicitly durative.
 
 ### Action Definition Example:
 ```C#
-action grab(symbol thing) {
-domain:
-    thing in KnownThings;
+action grab(KnownThing thing) {
 precondition:
-    !exists (symbol other) holding = other
+    !exists (KnownThing other) holding = other
 effect:
     holding = thing;
 mapping:
@@ -17,8 +15,6 @@ mapping:
     }
 }
 ```
-The _domain_ assignment can be used to restrict possible argument values, which can be helpful e.g. in a nondeterministic pick (depends on the semantics).
-
 The _precondition_ is an arbitrary boolean formula that specifies when the action becomes executable.
 
 The _effect_ is an assignment to a fluent (or to an element of a fluent if it has a complex type) that specifies how the world will change after the action has been successfully executed.
