@@ -12,6 +12,18 @@ A function that returns the sum of two numbers:
 ```C#
 number function plus(number lhs, number rhs) = lhs + rhs
 ```
+A function that return true if a number is greater than ten:
+```C#
+bool function gt10(number n) =
+    if (n > 10)
+        true
+    else
+        false
+```
+Alternative definition:
+```C#
+bool function gt10(number n) = n > 10
+```
 
 For the syntax of the respective available expression types, see:
 - [Boolean Expressions](Boolean-Expressions)
