@@ -25,7 +25,7 @@ It can be used e.g. to hardcode or ignore certain parameters for a backend actio
 # Forward Declaration
 For example to break dependency loops, an action can also be forward declared:
 ```C#
-action grab(symbol thing);
+action grab(KnownThing thing);
 ```
 After this, the action `grab(_)` can be referenced in procedural code, and can be defined anywhere later on.
 
