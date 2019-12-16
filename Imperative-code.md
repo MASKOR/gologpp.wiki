@@ -1,6 +1,6 @@
 All imperative code is made up of individual instructions.
 An instruction is a language element that does not have a truth value or evaluates to anything.
-It is either executable or not, and once it has started executing, it can fail.
+It is either possible to execute or not, and once it has started executing, it can fail.
 
 Many control flow instructions that are known from classical programming languages are also supported by `golog++`.
 Here, these are called [deterministic instructions](Deterministic-Instructions).
