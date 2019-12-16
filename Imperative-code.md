@@ -1,5 +1,5 @@
 All imperative code is made up of individual instructions.
-An instruction is a language element that does not evaluate to a truth value or anything else.
+An instruction is a language element that does not have a truth value or evaluates to anything.
 It is either executable or not, and once it has started executing, it can fail.
 
 Many control flow instructions that are known from classical programming languages are also supported by `golog++`.
