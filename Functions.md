@@ -6,6 +6,13 @@ In particular, that means they are always made up of exactly one expression of t
 ```C#
 TYPE function NAME(TYPE arg1 [, TYPE arg2 ...]) = EXPRESSION_OF_TYPE
 ```
+For the syntax of the respective available expression types, see:
+- [Boolean Expressions](Boolean-Expressions)
+- [Numeric Expressions (TODO)](Numeric-Expressions)
+- [String Expressions (TODO)](String-Expressions)
+- [Symbols (TODO)](Symbols)
+- [Lists (TODO)](Lists)
+- [Compounds (TODO)](Compounds)
 
 ## Examples
 A function that returns the sum of two numbers:
@@ -25,10 +32,3 @@ Alternative definition:
 bool function gt10(number n) = n > 10
 ```
 
-For the syntax of the respective available expression types, see:
-- [Boolean Expressions](Boolean-Expressions)
-- [Numeric Expressions (TODO)](Numeric-Expressions)
-- [String Expressions (TODO)](String-Expressions)
-- [Symbols (TODO)](Symbols)
-- [Lists (TODO)](Lists)
-- [Compounds (TODO)](Compounds)
