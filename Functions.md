@@ -7,12 +7,12 @@ In particular, that means they are always made up of exactly one expression of t
 TYPE function NAME(TYPE arg1 [, TYPE arg2 ...]) = EXPRESSION_OF_TYPE
 ```
 
-## Example
+## Examples
 A function that returns the sum of two numbers:
 ```C#
 number function plus(number lhs, number rhs) = lhs + rhs
 ```
-A function that return true if a number is greater than ten:
+A function that returns true if a number is greater than ten:
 ```C#
 bool function gt10(number n) =
     if (n > 10)
