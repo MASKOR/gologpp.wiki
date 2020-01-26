@@ -17,7 +17,7 @@ mapping:
 ```
 The _precondition_ is an arbitrary boolean formula that specifies when the action becomes executable.
 
-The _effect_ is an assignment to a fluent (or to an element of a fluent if it has a complex type) that specifies how the world will change after the action has been successfully executed.
+The _effect_ is an assignment to a [fluent](Fluents) (or to an element of a fluent if it has a complex type) that specifies how the world will change after the action has been successfully executed.
 
 The _mapping_ specifies what (real) action should be triggered in the platform backend to execute an action, and how its arguments should be passed on.
 It can be used e.g. to hardcode or ignore certain parameters for a backend action.
