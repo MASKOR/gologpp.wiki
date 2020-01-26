@@ -6,9 +6,9 @@ In `golog++`, all actions are implicitly durative.
 ```C#
 action grab(KnownThing thing) {
 precondition:
-    !exists (KnownThing other) holding = other
+    !exists (KnownThing other) holding() = other
 effect:
-    holding = thing;
+    holding() = thing;
 mapping:
     "execute_grab" {
          real_arg = thing
