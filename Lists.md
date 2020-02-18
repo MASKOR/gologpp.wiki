@@ -14,6 +14,7 @@ list[number] fluent f() {
 initially:
    () = list[number][1, 2, 3];
 }
+```
 
 ## List access
 ```C#
