@@ -43,3 +43,14 @@ start(grab(banana));
 say("Grabbing banana.");
 ```
 Here the `say` action will begin immediately after the execution of the `grab` action has been triggered, so the robot will talk while moving its arm.
+
+It is also possible to specify concurrent tasks and error handling with the `during` construct:
+```C#
+during(grab(banana)) {
+    say("Trying to grab banana.");
+} on_fail {
+    say("Failed to grab banana.");
+} on_cancel {
+    say("Grabbing attempt cancelled.");
+}
+```
