@@ -67,12 +67,5 @@ Find the executable (possible) choice for all nondeterminisms within `IMPERATIVE
 The search depth is limited to `HORIZON` primitive actions.
 **Caution:** Note that both the _start_ and the _end_ of a [durative action](Actions) count as one primitive action.
 
-## Return from function
-```
-RET_TYPE function NAME(TYPE1 arg1 [ , TYPE2 arg2 ... ])
-    return RET_TYPE_EXPRESSION;
-```
-A `return` must be the one and only statement in a function.
-
 ## Action call
 See [Action execution](Actions#execution).
