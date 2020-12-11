@@ -6,31 +6,13 @@ It represents the agent's general knowledge about how its world works.
 
 In addition, `golog++` is strictly typesafe, so any definitions of [domains](Domains), [compound types or list types](Types) apply to both the BAT and the imperative code.
 
-The main program can be a single simple or complex statement or a block of code enclosed in curly braces.
-
-### Main Program Example 1:
-Simple procedure call:
+The main program is conventionally a procedure called `main()`.
 
 ```C#
-win();
-```
-
-### Main Program Example 2:
-Complex statement
-
-```C#
-while (incoming_order())
-    serve_coffee();
-```
-
-### Main Program Example 3:
-Block of code
-
-```C#
-{
-    prepare_stuff();
-    explore();
+procedure main() {
     while (incoming_order())
         serve_coffee();
 }
 ```
+
+`serve_coffee()` could be another [procedure](procedure) or an [action](Action) call.
