@@ -4,14 +4,14 @@ In `golog++`, all actions are implicitly durative.
 
 ### Action Definition Example:
 ```C#
-action grab(KnownThing thing) {
+action grab(Thing t) {
 precondition:
-    !exists (KnownThing other) holding() = other
+    !exists (Thing other) holding() = other
 effect:
-    holding() = thing;
+    holding() = t;
 mapping:
     "execute_grab" {
-         real_arg = thing
+         grab_thing = t
     }
 }
 ```
