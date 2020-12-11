@@ -15,4 +15,4 @@ procedure main() {
 }
 ```
 
-`serve_coffee()` could be another [procedure](procedure) or an [action](Actions) call.
+`serve_coffee()` could be another [procedure](Imperative code) or an [action](Actions) call.
