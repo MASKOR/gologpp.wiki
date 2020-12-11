@@ -11,7 +11,7 @@ For the syntax of the respective available expression types, see:
 - [Numeric Expressions (TODO)](Numeric-Expressions)
 - [String Expressions (TODO)](String-Expressions)
 - [Symbols (TODO)](Symbols)
-- [Lists (TODO)](Lists)
+- [Lists](Lists)
 - [Compounds (TODO)](Compounds)
 
 ## Examples
