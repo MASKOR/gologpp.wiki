@@ -50,3 +50,9 @@ compound Pose {
    string frame 
 }
 ```
+
+Compound access:
+```C#
+procedure print_vector(Vector3 v)
+    print("( x=" + v.x + ", y=" + v.y + ", z=" + v.z + ")");
+```
