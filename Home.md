@@ -19,9 +19,9 @@ procedure main() {
 `serve_coffee()` could be another [procedure](Imperative-code) or an [action](Actions) call.
 
 
-#Setup
+# Setup
 
-##Basic installation
+## Basic installation
 
 - Install [ECLiPSe Prolog](http://eclipseclp.org/download.html)
 - Install [ReadyLog](https://github.com/MASKOR/readylog)
@@ -31,6 +31,6 @@ procedure main() {
 -- Compile: `cmake --build .` or in parallel `make -j$(nproc) -l$(nproc)`. CAUTION: The parser build uses up to 2GB of RAM per object file, so on a 16-threaded system the parallel build may use up to 32 GB of RAM.
 -- Run tests: `ctest`
 
-##Installing platform modeling support
+## Installing platform modeling support
 - Install [taptenc](https://github.com/TarikViehmann/taptenc) dependencies
 
