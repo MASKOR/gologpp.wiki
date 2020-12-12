@@ -5,7 +5,8 @@ It is comprised of a *Basic Action Theory* (BAT) and a (potentially [nondetermin
 The BAT describes the world in terms of [fluents](Fluents), and how the agent can affect it in terms of [actions](Actions) and their effects.
 The program as a whole is declarative because the only side effects are the effects of actions on the world as described by the BAT.
 
-In addition, golog++ is strictly typesafe, [type consistency](Types) in enforced throughout both the BAT and the imperative code.
+In addition, golog++ is strictly typesafe.
+[Type consistency](Types) in enforced throughout both the BAT and the imperative code.
 
 The main program is conventionally a procedure called `main()`.
 
