@@ -1,8 +1,9 @@
-`golog++` is an agent programming framework that aims to make GOLOG-based languages accessible and safe to use.
-A `golog++` program is comprised of a *Basic Action Theory* (BAT) and a (potentially [nondeterministic](Nondeterministic-Imperative-Code)) imperative [program](Deterministic-Imperative-Code).
-It is declarative because the only side effects are the effects of actions on the world as described by the BAT.
-The BAT is the set of all [fluent](Fluents) and [action](Actions) definitions.
-It represents the agent's general knowledge about how its world works.
+`golog++` is a safe and accessible agent programming framework and language.
+
+A `golog++` program combines an action model with the ability to interleave planning and scripting.
+It is comprised of a *Basic Action Theory* (BAT) and a (potentially [nondeterministic](Nondeterministic-Imperative-Code)) imperative [program](Deterministic-Imperative-Code).
+The BAT describes the world in terms of [fluent](Fluents), and how the agent can affect it in terms of [action](Actions) and their effects.
+The program as a whole is declarative because the only side effects are the effects of actions on the world as described by the BAT.
 
 In addition, `golog++` is strictly typesafe, so any definitions of [domains](Domains), [compound types or list types](Types) apply to both the BAT and the imperative code.
 
@@ -16,3 +17,20 @@ procedure main() {
 ```
 
 `serve_coffee()` could be another [procedure](Imperative-code) or an [action](Actions) call.
+
+
+#Setup
+
+##Basic installation
+
+- Install [ECLiPSe Prolog](http://eclipseclp.org/download.html)
+- Install [ReadyLog](https://github.com/MASKOR/readylog)
+- Install `golog++`:
+-- In the golog++ root folder: `mkdir build && cd build && cmake ..`
+-- Check the cmake output for errors, check in particular that eclipse-clp and ReadyLog have been found
+-- Compile: `cmake --build .` or in parallel `make -j$(nproc) -l$(nproc)`. CAUTION: The parser build uses up to 2GB of RAM per object file, so on a 16-threaded system the parallel build may use up to 32 GB of RAM.
+-- Run tests: `ctest`
+
+##Installing platform modeling support
+- Install [taptenc](https://github.com/TarikViehmann/taptenc) dependencies
+
