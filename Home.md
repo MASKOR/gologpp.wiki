@@ -1,11 +1,11 @@
-`golog++` is a safe and accessible agent programming framework and language.
+golog++ is a safe and accessible agent programming framework and language.
 
-A `golog++` program combines an action model with the ability to interleave planning and scripting.
+A golog++ program combines an action model with the ability to interleave planning and scripting.
 It is comprised of a *Basic Action Theory* (BAT) and a (potentially [nondeterministic](Nondeterministic-Imperative-Code)) imperative [program](Deterministic-Imperative-Code).
 The BAT describes the world in terms of [fluent](Fluents), and how the agent can affect it in terms of [action](Actions) and their effects.
 The program as a whole is declarative because the only side effects are the effects of actions on the world as described by the BAT.
 
-In addition, `golog++` is strictly typesafe, so any definitions of [domains](Domains), [compound types or list types](Types) apply to both the BAT and the imperative code.
+In addition, golog++ is strictly typesafe, so any definitions of [domains](Domains), [compound types or list types](Types) apply to both the BAT and the imperative code.
 
 The main program is conventionally a procedure called `main()`.
 
