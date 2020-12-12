@@ -25,7 +25,7 @@ procedure main() {
 
 - Install [ECLiPSe Prolog](http://eclipseclp.org/download.html)
 - Install [ReadyLog](https://github.com/MASKOR/readylog)
-- Install `golog++`:
+- Install golog++:
   - In the golog++ root folder: `mkdir build && cd build && cmake ..`
   - Check the cmake output for errors, check in particular that eclipse-clp and ReadyLog have been found
   - Compile: `cmake --build .` or in parallel `make -j$(nproc) -l$(nproc)`. **CAUTION**: The parser build uses up to 2GB of RAM per object file, so on a 16-threaded system the parallel build may use up to 32 GB of RAM.
