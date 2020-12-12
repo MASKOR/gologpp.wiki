@@ -25,12 +25,15 @@ procedure main() {
 
 - Install [ECLiPSe Prolog](http://eclipseclp.org/download.html)
 - Install [ReadyLog](https://github.com/MASKOR/readylog)
-- Install golog++:
-  - In the golog++ root folder: `mkdir build && cd build && cmake ..`
-  - Check the cmake output for errors, check in particular that eclipse-clp and ReadyLog have been found
-  - Compile: `cmake --build .` or in parallel `make -j$(nproc) -l$(nproc)`. **CAUTION**: The parser build uses up to 2GB of RAM per object file, so on a 16-threaded system the parallel build may use up to 32 GB of RAM.
-  - Run tests: `ctest`
+- In the golog++ root folder: `mkdir build && cd build && cmake ..`
+- Check the cmake output for errors, check in particular that eclipse-clp and ReadyLog have been found
+- Compile: `cmake --build .` or in parallel `make -j$(nproc) -l$(nproc)`. **CAUTION**: The parser build uses up to 2GB of RAM per object file, so on a 16-threaded system the parallel build may use up to 32 GB of RAM.
+- Run tests: `ctest`
 
 ## Installing platform modeling support
-- Install [taptenc](https://github.com/TarikViehmann/taptenc) dependencies
-
+- Install [libutap](https://github.com/MASKOR/libutap)
+- Install [UPPAAL](https://www.it.uu.se/research/group/darts/uppaal/download.shtml)
+- Go to the golog++ build folder (e.g. `cd build`)
+- Enable taptenc semantics: `cmake -DBUILD_TAPTENC_SEMANTICS=ON ..` or interactively with `ccmake ..`
+- Compile: `cmake --build .` or in parallel `make -j$(nproc) -l$(nproc)`.
+- Run tests: `ctest`
