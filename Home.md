@@ -23,10 +23,10 @@ procedure main() {
 
 ## Basic installation
 
-- Install [ECLiPSe Prolog](http://eclipseclp.org/download.html)
+- Install _[ECLiPSe Prolog](http://eclipseclp.org/download.html)_
 - Install [ReadyLog](https://github.com/MASKOR/readylog) (e.g. to `~/readylog`)
-- Tell golog++ where to look for ReadyLog: `echo 'export READYLOG_PL=~/readylog/interpreter' >> ~/.bashrc`
-- In the golog++ root folder: `mkdir build && cd build && cmake ..`
+- Tell _golog++_ where to look for _ReadyLog_: `echo 'export READYLOG_PL=~/readylog/interpreter' >> ~/.bashrc`
+- In the _golog++_ root folder: `mkdir build && cd build && cmake ..`
 - Check the cmake output for errors, check in particular that eclipse-clp and ReadyLog have been found
 - Compile: `cmake --build .` or in parallel `make -j$(nproc) -l$(nproc)`. **CAUTION**: The parser build uses up to 2GB of RAM per object file, so on a 16-threaded system the parallel build may use up to 32 GB of RAM.
 - Run tests: `ctest`
@@ -34,8 +34,8 @@ procedure main() {
 ## Installing platform modeling support
 - Install [libutap](https://github.com/MASKOR/libutap)
 - Install [UPPAAL](https://www.it.uu.se/research/group/darts/uppaal/download.shtml) (e.g. to `~/uppaal64-4.1.24`)
-- Tell golog++ where to look for the `verifyta` binary: `echo 'export VERIFYTA_DIR=~/uppaal64-4.1.24/bin-Linux' >> ~/.bashrc`
-- Go to the golog++ build folder (e.g. `cd build`)
+- Tell _golog++_ where to look for the _verifyta_ binary: `echo 'export VERIFYTA_DIR=~/uppaal64-4.1.24/bin-Linux' >> ~/.bashrc`
+- Go to the _golog++_ build folder (e.g. `cd build`)
 - Enable taptenc semantics: `cmake -DBUILD_TAPTENC_SEMANTICS=ON ..` or interactively with `ccmake ..`
 - Compile: `cmake --build .` or in parallel `make -j$(nproc) -l$(nproc)`.
 - Run tests: `ctest`
