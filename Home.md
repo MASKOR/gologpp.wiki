@@ -31,7 +31,10 @@ procedure main() {
 echo 'export READYLOG_PL=~/readylog/interpreter' >> ~/.bashrc
 source ~/.bashrc
 ```
-- In the _golog++_ root folder (e.g. `~/gologpp`): `mkdir build && cd build && cmake ..`
+- In the _golog++_ root folder (e.g. `~/gologpp`): 
+```bash
+mkdir build && cd build && cmake ..
+```
 - Check the cmake output for errors, check in particular that _eclipse-clp_ and _ReadyLog_ have been found
 - Compile: `cmake --build .` or in parallel `make -j$(nproc) -l$(nproc)`. **CAUTION**: The parser build uses up to 2GB of RAM per object file, so on a 16-threaded system the parallel build may use up to 32 GB of RAM.
 - Run tests: `ctest`
@@ -45,6 +48,13 @@ echo 'export VERIFYTA_DIR=~/uppaal64/bin-Linux' >> ~/.bashrc
 source ~/.bashrc`
 ```
 - Go to the _golog++_ build folder (e.g. `cd ~/gologpp/build`)
-- Enable taptenc semantics: `cmake -DBUILD_TAPTENC_SEMANTICS=ON ..` or interactively with `ccmake ..`
-- Compile: `cmake --build .` or in parallel `make -j$(nproc) -l$(nproc)`.
+- Enable taptenc semantics: 
+```bash
+cmake -DBUILD_TAPTENC_SEMANTICS=ON ..` or interactively with `ccmake ..`
+```
+- Compile: 
+```bash
+cmake --build . # or in parallel:
+make -j$(nproc) -l$(nproc)
+```
 - Run tests: `ctest`
