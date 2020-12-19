@@ -4,7 +4,7 @@ With the [taptenc](https://github.com/TarikViehmann/taptenc) semantics, we can p
 Constraint ::= ActionFormula ":" StateFormula
 ActionFormula ::= Hook "(" ActionSpec ")" | ActionFormula "|" ActionFormula
 Hook ::= "start" | "end" | "finish" | "fail" | "cancel"
-ActionSpec ::= ActionName "(" ActionArgs? ")"
+ActionSpec ::= ActionName "(" [ActionArgs] ")"
 ActionArgs ::= "*" | Value [ "," ActionArgs ]
 StateFormula ::= AtomicSF | UnaryOp AtomicSF | AtomicSF BinaryOp AtomicSF
 AtomicSF ::= "state" "(" Component ")" | AtomicSF "|" AtomicSF | "!" AtomicSF
