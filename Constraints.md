@@ -6,4 +6,6 @@ ActionFormula ::= Hook "(" ActionSpec ")" | ActionFormula "|" ActionFormula
 Hook ::= "start" | "end" | "finish" | "fail" | "cancel"
 StateFormula ::= AtomicSF | UnaryOp AtomicSF | AtomicSF BinaryOp AtomicSF
 AtomicSF ::= "state" "(" Component ")" | AtomicSF "|" AtomicSF | "!" AtomicSF
+UnaryOp ::= "future" | "past"
+BinaryOp ::= "until" | "since"
 ```
