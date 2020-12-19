@@ -3,13 +3,18 @@ With the [taptenc](https://github.com/TarikViehmann/taptenc) semantics, we can p
 ```ebnf
 Constraint ::= ActionFormula ":" StateFormula
 
-ActionFormula ::= Hook "(" ActionSpec ")" | ActionFormula "|" ActionFormula
+ActionFormula ::= Hook "(" ActionSpec ")" 
+                  | ActionFormula "|" ActionFormula
 Hook ::= "start" | "end" | "finish" | "fail" | "cancel"
 ActionSpec ::= ActionName "(" [ActionArgs] ")"
 ActionArgs ::= "*" | Value [ "," ActionArgs ]
 
-StateFormula ::= AtomicSF | UnaryOp AtomicSF | AtomicSF BinaryOp AtomicSF
-AtomicSF ::= "state" "(" Component ")" | AtomicSF "|" AtomicSF | "!" AtomicSF
+StateFormula ::= AtomicSF 
+                 | UnaryOp AtomicSF
+                 | AtomicSF BinaryOp AtomicSF
+AtomicSF ::= "state" "(" Component ")"
+             | AtomicSF "|" AtomicSF
+             | "!" AtomicSF
 UnaryOp ::= "future" | "past"
 BinaryOp ::= "until" | "since"
 ```
