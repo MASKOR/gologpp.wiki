@@ -2,4 +2,5 @@ With the [taptenc](https://github.com/TarikViehmann/taptenc) semantics, we can p
 
 ```ebnf
 Constraint ::= ActionFormula ":" StateFormula
+ActionFormula ::= Hook "(" ActionSpec ")" | ActionFormula "|" ActionFormula
 ```
