@@ -29,7 +29,7 @@ procedure main() {
 - Tell _golog++_ where to look for _ReadyLog_:
 ```bash
 echo 'export READYLOG_PL=~/readylog/interpreter' >> ~/.bashrc
-. ~/.bashrc
+source ~/.bashrc
 ```
 - In the _golog++_ root folder (e.g. `~/gologpp`): `mkdir build && cd build && cmake ..`
 - Check the cmake output for errors, check in particular that _eclipse-clp_ and _ReadyLog_ have been found
@@ -42,7 +42,7 @@ echo 'export READYLOG_PL=~/readylog/interpreter' >> ~/.bashrc
 - Tell _golog++_ where to look for the _verifyta_ binary: 
 ```bash
 echo 'export VERIFYTA_DIR=~/uppaal64/bin-Linux' >> ~/.bashrc
-. ~/.bashrc`
+source ~/.bashrc`
 ```
 - Go to the _golog++_ build folder (e.g. `cd ~/gologpp/build`)
 - Enable taptenc semantics: `cmake -DBUILD_TAPTENC_SEMANTICS=ON ..` or interactively with `ccmake ..`
