@@ -6,7 +6,7 @@ Constraint ::= ActionFormula ":" StateFormula
 
 ActionFormula ::= Hook "(" ActionSpec ")"
     | ActionFormula "|" ActionFormula
-    | during "(" ActionSpec ")"
+    | "during" "(" ActionSpec ")"
 Hook ::= "start" | "end" | "finish" | "fail" | "cancel"
 ActionSpec ::= ActionName "(" [ ActionArgs ] ")"
 ActionArgs ::= "*" | Value [ "," ActionArgs ]
