@@ -35,7 +35,7 @@ procedure main() {
 ## Installing platform modeling support
 - Install _[libutap](https://github.com/MASKOR/libutap)_
 - Install _[UPPAAL](https://www.it.uu.se/research/group/darts/uppaal/download.shtml)_ (e.g. to `~/uppaal64`)
-- Tell _golog++_ where to look for the _verifyta_ binary: `echo 'export VERIFYTA_DIR=~/uppaal64/bin-Linux' >> ~/.bashrc`
+- Tell _golog++_ where to look for the _verifyta_ binary: `echo 'export VERIFYTA_DIR=~/uppaal64/bin-Linux' >> ~/.bashrc && . ~/.bashrc`
 - Go to the _golog++_ build folder (e.g. `cd ~/gologpp/build`)
 - Enable taptenc semantics: `cmake -DBUILD_TAPTENC_SEMANTICS=ON ..` or interactively with `ccmake ..`
 - Compile: `cmake --build .` or in parallel `make -j$(nproc) -l$(nproc)`.
