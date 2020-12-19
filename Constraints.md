@@ -22,4 +22,4 @@ UnaryOp ::= "future" | "past"
 BinaryOp ::= "until" | "since"
 ```
 
-Note that the general _golog++_ constraint syntax is less restrictive than this, so when more powerful platform semantics are implemented the parser hopefully won't have to be extended.
+Note that the general _golog++_ constraint syntax is less restrictive than this, so more powerful platform semantics can be implemented without extending the parser.
