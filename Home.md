@@ -36,7 +36,12 @@ source ~/.bashrc
 mkdir build && cd build && cmake ..
 ```
 - Check the cmake output for errors, check in particular that _eclipse-clp_ and _ReadyLog_ have been found
-- Compile: `cmake --build .` or in parallel `make -j$(nproc) -l$(nproc)`. **CAUTION**: The parser build uses up to 2GB of RAM per object file, so on a 16-threaded system the parallel build may use up to 32 GB of RAM.
+- Compile (**CAUTION**: The parser build uses up to 2GB of RAM per object file, so on a 16-threaded system the parallel build may use up to 32 GB of RAM):
+```bash
+cmake --build .
+# or in parallel:
+make -j$(nproc) -l$(nproc)
+```
 - Run tests: `ctest`
 
 ## Installing platform modeling support
@@ -54,7 +59,8 @@ cmake -DBUILD_TAPTENC_SEMANTICS=ON ..` or interactively with `ccmake ..`
 ```
 - Compile: 
 ```bash
-cmake --build . # or in parallel:
+cmake --build .
+# or in parallel:
 make -j$(nproc) -l$(nproc)
 ```
 - Run tests: `ctest`
