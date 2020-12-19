@@ -1,3 +1,4 @@
+# Taptenc Semantics
 With the [taptenc](https://github.com/TarikViehmann/taptenc) semantics, we can process constraints of the following forms:
 
 ```ebnf
@@ -16,5 +17,8 @@ AtomicSF ::= "state" "(" Component ")"
              | AtomicSF "|" AtomicSF
              | "!" AtomicSF
 UnaryOp ::= "future" | "past"
+
 BinaryOp ::= "until" | "since"
 ```
+
+Note that the general _golog++_ constraint syntax is less restrictive than this, so when more powerful platform semantics are implemented the syntax hopefully won't have to be extended.
