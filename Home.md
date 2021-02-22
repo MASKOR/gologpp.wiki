@@ -55,7 +55,9 @@ source ~/.bashrc`
 - Go to the _golog++_ build folder (e.g. `cd ~/gologpp/build`)
 - Enable taptenc semantics: 
 ```bash
-cmake -DBUILD_TAPTENC_SEMANTICS=ON ..` or interactively with `ccmake ..`
+cmake -DBUILD_TAPTENC_SEMANTICS=ON ..`
+# or interactively:
+ccmake ..
 ```
 - Compile: 
 ```bash
