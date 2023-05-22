@@ -30,6 +30,10 @@ action grab(KnownThing thing);
 After this, the action `grab(_)` can be referenced in procedural code, and can be defined anywhere later on.
 
 # Execution
+An action is said to be impossible if its precondition is not satisfied in the given situation.
+If a program tries to execute an impossible action, it will be blocked until the next exogenous event(s).
+If it has become possible after the effects of the exogenous events have been applied, it will be executed.
+
 An action can be called either synchronously or asynchronously.
 A synchronous call is simply the name of the action with arguments, e.g:
 ```C#
@@ -56,6 +60,3 @@ during(grab(banana)) {
 ```
 
 ## Preconditions and possibility
-An action is said to be impossible if its precondition is not satisfied in the given situation.
-If a program tries to execute an impossible action, it will be blocked until the next exogenous event(s).
-If it is possible after the effects of the exogenous events have been applied, it will be executed.
