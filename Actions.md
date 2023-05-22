@@ -58,5 +58,3 @@ during(grab(banana)) {
     say("Grabbing attempt cancelled.");
 }
 ```
-
-## Preconditions and possibility
