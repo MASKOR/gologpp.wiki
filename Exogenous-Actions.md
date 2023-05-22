@@ -9,7 +9,7 @@ It only has an `effect` and possibly a `mapping` and an optional `silent` settin
 ```C#
 exog_action EXOG_NAME(args...) {
 effect:
-  EFFECT_AXIOM,
+  EFFECT_AXIOM;
   ...
 mapping:
   ACTION_MAPPING
