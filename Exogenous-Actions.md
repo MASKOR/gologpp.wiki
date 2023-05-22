@@ -7,7 +7,7 @@ It only has an `effect` and possibly a `mapping` and an optional `silent` settin
 
 ## Syntax
 ```C#
-exog_action EXOG_NAME(args...) {
+exog_action EXOG_NAME(ARGS...) {
 effect:
   EFFECT_AXIOM;
   ...
