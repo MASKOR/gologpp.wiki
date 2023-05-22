@@ -1,17 +1,18 @@
 # Basic Types
 `golog++` is a strictly typed language without implicit conversion.
-The basic types `bool`, `number`, `string` and `symbol` are always defined.
+The basic types `bool`, `number` and `string` are always defined.
+All other types are user-defined.
 
 `golog++` does not distinguish between floating-point and integral numbers, and it does not specify any conversion logic.
 Number conversion is handled by the semantics backend, which should be transparent to the programmer.
 
 All non-strings can be converted to strings with the `to_string(_)` function, and strings can be concatenated with the `+` operator.
 
-## Symbols
+# Symbols
 A symbol is a known, unquoted name that must be defined as an element of some [domain](Domains) before it can be referenced anywhere else in the code.
 
-# Complex types
-Complex types are composite structures, either lists of an arbitrary number of elements of the same type (accessible by index), or compounds of a finite number of named elements which can have different types.
+# User-defined Types
+User-defined types are structures: Either [[Domains], _lists_ of an arbitrary number of elements of the same type (accessible by index), or compounds of a finite number of named elements which can have different types.
 Since there is an infinite number possible type compositions, new complex types must be defined before they can be used anywhere in the code.
 
 ## Lists
