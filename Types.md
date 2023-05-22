@@ -12,7 +12,7 @@ All non-strings can be converted to strings with the `to_string(_)` function, an
 A symbol is a known, unquoted name that must be defined as an element of some [domain](Domains) before it can be referenced anywhere else in the code.
 
 # User-defined Types
-User-defined types are structures: Either [Domains], _lists_ of an arbitrary number of elements of the same type (accessible by index), or compounds of a finite number of named elements which can have different types.
+User-defined types are structures: Either [Domains](Domains), _lists_ of an arbitrary number of elements of the same type (accessible by index), or compounds of a finite number of named elements which can have different types.
 Since there is an infinite number possible type compositions, new complex types must be defined before they can be used anywhere in the code.
 
 ## Lists
