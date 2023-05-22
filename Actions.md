@@ -54,3 +54,8 @@ during(grab(banana)) {
     say("Grabbing attempt cancelled.");
 }
 ```
+
+## Preconditions and possibility
+An action is said to be impossible if its precondition is not satisfied in the given situation.
+If a program tries to execute an impossible action, it will be blocked until the next exogenous event(s).
+If it is possible after the effects of the exogenous events have been applied, it will be executed.
