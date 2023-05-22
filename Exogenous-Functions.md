@@ -6,6 +6,6 @@ Exogenous functions are also used to query the sensed value after completing a s
 
 # Syntax
 ```C#
-TYPE exog_function NAME(ARGS...) // No body
+TYPE exog_function NAME(ARGS...) // No body, implementation lives in the platform backend
 ```
 
