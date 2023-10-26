@@ -70,7 +70,7 @@ Since all built-in types can be thought of as infinite sets, only user-defined `
 symbol domain block = {a, b, c}
 symbol domain location = block | {table} // Set union, i.e. location = {a, b, c, table}
 ```
-Here, the type `location` subsumes the type `block` (i.e. `block` is a subset of `location`). Thus, given:
+Here, the type `location` subsumes the type `block` (i.e. `block` is a subset of `location`). The type `symbol` subsumes `location`, and thereby also `block`. Thus, given:
 ```C#
 block fluent b();
 location fluent l();
