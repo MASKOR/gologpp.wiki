@@ -67,7 +67,7 @@ Since all built-in types can be thought of as infinite sets, only user-defined `
 
 This is equivalent to saying `golog++` has only *downcasting* and **no** *upcasting* in OOP terms.
 
-## Example:
+## Example
 ```C#
 symbol domain block = {a, b, c}
 symbol domain location = block | {table} // Set union, i.e. location = {a, b, c, table}
