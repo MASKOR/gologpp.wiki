@@ -29,7 +29,7 @@ if (BOOLEAN_EXPRESSION)
 [ else
     IMPERATIVE_STATEMENT ]
 ```
-**Fails**: When the executed `IMPERATIVE_STATEMENT`.
+**Fails**: When the executed `IMPERATIVE_STATEMENT` fails.
 
 **Possible**: Iff according to the `BOOLEAN_EXPRESSION` the respective `IMPERATIVE_STATEMENT` is possible.
 
