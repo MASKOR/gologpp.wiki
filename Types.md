@@ -58,3 +58,33 @@ procedure print_vector(Vector3 v) {
     print("( x=" + v.x + ", y=" + v.y + ", z=" + v.z + ")");
 }
 ```
+
+# Type Subsumption and Assignment
+
+`golog++` has no implicit type conversion.
+The only case where an assignment between expressions of inequal types is possible is if the left-hand side's type _subsumes_ the right-hand side's type.
+Since all built-in types can be thought of as infinite sets, only user-defined `domain` types can be subsumed by other types, because they are the only ones that have a defined, finite number of elements.
+
+## Example:
+```C#
+symbol domain block = {a, b, c}
+symbol domain location = block | {table} # Set union, i.e. location = {a, b, c, table}
+```
+Here, the type `location` subsumes the type `block` (i.e. `block` is a subset of `location`). Thus, given:
+```C#
+block fluent b();
+location fluent l();
+symbol fluent s();
+```
+The following are **valid** assignments:
+```C#
+s() = l();
+s() = b();
+l() = b();
+```
+While the following are **invalid**:
+```C#
+b() = l();
+b() = s();
+l() = s();
+```
