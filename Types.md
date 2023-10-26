@@ -65,6 +65,8 @@ procedure print_vector(Vector3 v) {
 The only case where an assignment between expressions of inequal types is possible is if the left-hand side's type _subsumes_ the right-hand side's type.
 Since all built-in types can be thought of as infinite sets, only user-defined `domain` types can be subsumed by other types, because they are the only ones that have a defined, finite number of elements.
 
+This is equivalent to saying `golog++` has only *downcasting* and **no** *upcasting* in OOP terms.
+
 ## Example:
 ```C#
 symbol domain block = {a, b, c}
@@ -88,3 +90,4 @@ b() = l();
 b() = s();
 l() = s();
 ```
+Note that by extension, every builtin type `T` is a strict superset of every user-defined type `T domain`.
