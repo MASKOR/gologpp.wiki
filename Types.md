@@ -84,7 +84,7 @@ s() = l();
 s() = b();
 l() = b();
 ```
-While the following are **invalid**:
+While the following are **invalid** and will raise a TypeError when attempting to load the code:
 ```C#
 b() = l();
 b() = s();
