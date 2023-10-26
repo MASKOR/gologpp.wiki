@@ -91,4 +91,4 @@ b() = s();
 l() = s();
 ```
 
-Note that by extension, every builtin type `T` is a strict superset of every user-defined type `T domain`.
+Note that by extension, every builtin type `T` is a strict superset of every user-defined type `T domain USERTYPE`.
