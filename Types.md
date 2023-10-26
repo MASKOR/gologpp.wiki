@@ -68,7 +68,7 @@ Since all built-in types can be thought of as infinite sets, only user-defined `
 ## Example:
 ```C#
 symbol domain block = {a, b, c}
-symbol domain location = block | {table} # Set union, i.e. location = {a, b, c, table}
+symbol domain location = block | {table} // Set union, i.e. location = {a, b, c, table}
 ```
 Here, the type `location` subsumes the type `block` (i.e. `block` is a subset of `location`). Thus, given:
 ```C#
